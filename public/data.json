@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "playerType": "Batsman",
+    "price": 1200000,
+    "playerImg": "https://i.ibb.co.com/VprLcFBf/images.jpg"
+  },
+  {
+    "id": 2,
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "playerType": "Batsman",
+    "price": 1100000,
+    "playerImg": "https://i.ibb.co.com/qL20fcZb/images.jpg"
+  },
+  {
+    "id": 3,
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "playerType": "All-Rounder",
+    "price": 1300000,
+    "playerImg": "https://i.ibb.co.com/1ft2QFxB/images.jpg"
+  },
+  {
+    "id": 4,
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm orthodox",
+    "playerType": "All-Rounder",
+    "price": 1000000,
+    "playerImg": "https://i.ibb.co.com/M5GHZJnv/images.jpg"
+  },
+  {
+    "id": 5,
+    "playerName": "Jasprit Bumrah",
+    "playerCountry": "India",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "playerType": "Bowler",
+    "price": 1250000,
+    "playerImg": "https://i.ibb.co.com/C3VvvDpJ/images.jpg"
+  },
+  {
+    "id": 6,
+    "playerName": "Mitchell Starc",
+    "playerCountry": "Australia",
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast",
+    "playerType": "Bowler",
+    "price": 1150000,
+    "playerImg": "https://i.ibb.co.com/NgrbBK3q/images.jpg"
+  },
+  {
+    "id": 7,
+    "playerName": "Jos Buttler",
+    "playerCountry": "England",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Wicketkeeper",
+    "playerType": "Wicketkeeper",
+    "price": 1050000,
+    "playerImg": "https://i.ibb.co.com/pBKXrLs3/images.jpg"
+  },
+  {
+    "id": 8,
+    "playerName": "Kane Williamson",
+    "playerCountry": "New Zealand",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "playerType": "Batsman",
+    "price": 1080000,
+    "playerImg": "https://i.ibb.co.com/WTByPFb/images.jpg"
+  },
+  {
+    "id": 9,
+    "playerName": "David Warner",
+    "playerCountry": "Australia",
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "playerType": "Batsman",
+    "price": 1020000,
+    "playerImg": "https://i.ibb.co.com/vvwGwS9s/images.jpg"
+  },
+  {
+    "id": 10,
+    "playerName": "Rohit Sharma",
+    "playerCountry": "India",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "playerType": "Batsman",
+    "price": 1180000,
+    "playerImg": "https://i.ibb.co.com/RMtqk6F/images.jpg"
+  },
+  {
+    "id": 11,
+    "playerName": "AB de Villiers",
+    "playerCountry": "South Africa",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "playerType": "Wicketkeeper",
+    "price": 1350000,
+    "playerImg": "https://i.ibb.co.com/bj3FnPH6/images.jpg"
+  },
+  {
+    "id": 12,
+    "playerName": "Chris Gayle",
+    "playerCountry": "West Indies",
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "playerType": "Batsman",
+    "price": 950000,
+    "playerImg": "https://i.ibb.co.com/39tPCxDq/images.jpg"
+  },
+  {
+    "id": 13,
+    "playerName": "Andre Russell",
+    "playerCountry": "West Indies",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "playerType": "All-Rounder",
+    "price": 1250000,
+    "playerImg": "https://i.ibb.co.com/cSbxmwZq/images.jpg"
+  },
+  {
+    "id": 14,
+    "playerName": "Hardik Pandya",
+    "playerCountry": "India",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "playerType": "All-Rounder",
+    "price": 1220000,
+    "playerImg": "https://i.ibb.co.com/b5yc9P4m/images.jpg"
+  },
+  {
+    "id": 15,
+    "playerName": "Trent Boult",
+    "playerCountry": "New Zealand",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Left-arm fast-medium",
+    "playerType": "Bowler",
+    "price": 990000,
+    "playerImg": "https://i.ibb.co.com/ksbv8jVL/images.jpg"
+  },
+  {
+    "id": 16,
+    "playerName": "Steve Smith",
+    "playerCountry": "Australia",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "playerType": "Batsman",
+    "price": 1120000,
+    "playerImg": "https://i.ibb.co.com/RpdHdG03/images.jpg"
+  },
+  {
+    "id": 17,
+    "playerName": "Mushfiqur Rahim",
+    "playerCountry": "Bangladesh",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Wicketkeeper",
+    "playerType": "Wicketkeeper",
+    "price": 870000,
+    "playerImg": "https://i.ibb.co.com/Gf3zf4Jw/images.jpg"
+  },
+  {
+    "id": 18,
+    "playerName": "Shaheen Afridi",
+    "playerCountry": "Pakistan",
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast",
+    "playerType": "Bowler",
+    "price": 980000,
+    "playerImg": "https://i.ibb.co.com/7NZBtfkR/images.jpg"
+  },
+  {
+    "id": 19,
+    "playerName": "Glenn Maxwell",
+    "playerCountry": "Australia",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "playerType": "All-Rounder",
+    "price": 1170000,
+    "playerImg": "https://i.ibb.co.com/vxC1BMs5/images.jpg"
+  },
+  {
+    "id": 20,
+    "playerName": "KL Rahul",
+    "playerCountry": "India",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Wicketkeeper",
+    "playerType": "Wicketkeeper",
+    "price": 1090000,
+    "playerImg": "https://i.ibb.co.com/x8LGqHqr/images.jpg"
+  }
+]
